@@ -9,7 +9,7 @@
 * ☁️ **[Render Deployment Guide](https://github.com/GoogleHub67/Lichess-MakeChessBetter/wiki/Render%E2%80%90Deployment%E2%80%90Guide)**
 * 🛡️ **[Security & Fair Play](https://github.com/GoogleHub67/Lichess-MakeChessBetter/wiki/Security%E2%80%90And%E2%80%90Fair%E2%80%90Play)**
 * 📜 **[Changelog & Version History](https://github.com/GoogleHub67/Lichess-MakeChessBetter/wiki/Changelog%E2%80%90And%E2%80%90Version%E2%80%90History)**
-* ❓ **[Frequently Asked Questions](https://github.com/GoogleHub67/Lichess-MakeChessBetter/wiki/FAQs)
+* ❓ **[Frequently Asked Questions](https://github.com/GoogleHub67/Lichess-MakeChessBetter/wiki/FAQs)**
 
 ---
 
