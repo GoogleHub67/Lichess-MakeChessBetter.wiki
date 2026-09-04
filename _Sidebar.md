@@ -16,13 +16,12 @@
 ---
 
 ### 📣 Connect & Social Media
-* 📺 **[YouTube](https://youtube.com)** (Project Updates)
-* 🐦 **[X / Twitter](https://x.com)** (Developer Feed)
-* 💬 **[Discord Server](https://discord.gg)** (Community Chat)
+* 📺 **[YouTube](https://youtube.com/@Aarav_Chess)** (Project Updates)
+* 🐦 **[X / Twitter](https://x.com/Tactic_Titan)** (Developer Feed)
 * 📧 **[Developer Email](mailto:aaravpatel14.in@gmail.com)** (Inquiries)
-* 🟥 **[Reddit](https://reddit.com)** (Community Profile)
-* ♟️ **[Chess.com](https://chess.com)** (Personal Account)
-* 🏛️ **[Internet Archive](https://archive.org)** (Digital Library Hub)
+* 🟥 **[Reddit](https://reddit.com/Remarkable_Elk_1077)** (Community Profile)
+* ♟️ **[Chess.com](https://chess.com/username/Sturm_Gambit_f4_d5_c4)** (Personal Account)
+* 🏛️ **[Internet Archive](https://archive.org/details/@aarav_patel605)** (Digital Library Hub)
 
 ---
 
