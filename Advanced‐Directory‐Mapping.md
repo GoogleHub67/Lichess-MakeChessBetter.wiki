@@ -7,7 +7,6 @@ This blueprint breaks down the exact operational purpose of every module, config
 ## 📂 Complete File System Tree
 
 ```text
-
 Lichess-MakeChessBetter/
 ├── .ai/                                  # Project AI prompt guidance and settings.
 │   ├── AI.md                             # Documentation for AI system configuration prompts.
