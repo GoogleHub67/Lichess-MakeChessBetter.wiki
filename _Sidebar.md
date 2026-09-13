@@ -34,4 +34,4 @@
 * 🐟 **[Stockfish 18](https://stockfishchess.org)** (Core classical chess engine)
 * 🧚 **[Fairy-Stockfish](https://github.com/fairy-stockfish/Fairy-Stockfish)** (Variant engine integration)
 * 🐍 **[python-chess](https://python-chess.readthedocs.io)** (Python move validation library)
-* 📖 **[gm2001.bin](https://github.com/michaeldv/donna-opening-books)** (Polyglot opening book by Oliver Deville)
+* 📖 **[gm2001.bin](https://github.com/michaeldv/donna_opening_books)** (Polyglot opening book by Oliver Deville)
