@@ -5,9 +5,9 @@
 * 🗂️ **[Directory Mapping](https://github.com/GoogleHub67/Lichess-MakeChessBetter/wiki/Advanced%E2%80%90Directory%E2%80%90Mapping)**
 * 🚀 **[Advanced Usage & Tuning](https://github.com/GoogleHub67/Lichess-MakeChessBetter/wiki/Advanced%E2%80%90Framework)**
 * 🔄 **[Data Flow & Architecture](https://github.com/GoogleHub67/Lichess-MakeChessBetter/wiki/Data%E2%80%90Flow%E2%80%90And%E2%80%90State%E2%80%90Machine)**
-* 📦 **[Dependency Explanations](https://github.com/GoogleHub67/Lichess-MakeChessBetter/Dependency%E2%80%90Explanations)
+* 📦 **[Dependency Explanations](https://github.com/GoogleHub67/Lichess-MakeChessBetter/Dependency%E2%80%90Explanations)**
 * 🤖 **[CI/CD Build Pipeline](https://github.com/GoogleHub67/Lichess-MakeChessBetter/wiki/Advanced%E2%80%90CI%E2%80%90CD%E2%80%90Automation)**
-* 🍓 **[Future Raspberry Pi Ideas](https://github.com/GoogleHub67/Lichess-MakeChessBetter/wiki/Raspberry
+* 🍓 **[Future Raspberry Pi Ideas](https://github.com/GoogleHub67/Lichess-MakeChessBetter/wiki/Raspberry%E2%80%90Pi)**
 * ☁️ **[Render Deployment Guide](https://github.com/GoogleHub67/Lichess-MakeChessBetter/wiki/Render%E2%80%90Deployment%E2%80%90Guide)**
 * 🛡️ **[Security & Fair Play](https://github.com/GoogleHub67/Lichess-MakeChessBetter/wiki/Security%E2%80%90And%E2%80%90Fair%E2%80%90Play)**
 * ❓ **[Frequently Asked Questions](https://github.com/GoogleHub67/Lichess-MakeChessBetter/wiki/FAQs)**
